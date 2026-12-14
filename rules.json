@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "selectors": [
+    ".sponsored-slot-float",
+    "[class*='pop-layer']",
+    "[id^='overlay-ad']"
+  ],
+  "textPatterns": [
+    "^(download|play|watch)\\s+(now|free|hd|here|full)\\b"
+  ],
+  "blockHosts": [
+    "cryptocasino.com",
+    "betano.ca",
+    "tonybet.ca",
+    "unlimitedadblocker.pro"
+  ]
+}
