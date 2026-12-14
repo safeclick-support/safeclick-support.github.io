@@ -6,7 +6,11 @@ This is an early test version, while the Chrome Web Store reviews it. It takes a
 
 ## Before you start
 
-You need the file `safeclick-0.1.0.zip`. It is not on this page. Ask the person who invited you to send it, and only install a copy that came from them.
+You need the file `safeclick-0.1.1.zip`. It is not on this page. Ask the person who invited you to send it, and only install a copy that came from them.
+
+## Already have an older test version?
+
+Remove it first: open the extensions page, click **Remove** under SafeClick, and delete its folder.
 
 ## Install
 
@@ -30,7 +34,7 @@ Click the SafeClick icon on any page.
 
 ## Tell us what went wrong
 
-Use **Report a trap** (it missed something) or **This broke the site**. You see the whole report before you send it. It goes by email, so we will see your email address. You can also write to safeclick.help@gmail.com.
+Use **Report a trap** (it missed something) or **This broke the site**, write what happened, and press **Send anonymously**. No name or email is sent. It does include the page's address and what SafeClick saw there, which you can check under **See what's sent**. You can also write to safeclick.help@gmail.com, and then we will see your email address.
 
 ## Privacy
 

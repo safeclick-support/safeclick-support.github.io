@@ -33,17 +33,25 @@
 <p>This data stays on your device. We cannot see it. You can delete it at any time by removing the extension.</p>
 <h2>What is sent to us</h2>
 <p><strong>Rules updates.</strong> About once a day SafeClick downloads a rules file (the list of known scam sites and trap patterns) from a public web address we host. The request contains no personal data, settings or browsing data. It may include a version tag of the file you already have, so an unchanged file is not downloaded again. Like any website, the hosting service may briefly log technical details such as your IP address for security. We do not use those logs to identify or track you.</p>
-<p><strong>Reports you choose to send.</strong> "Report a trap" and "This broke the site" let you tell us about a problem. They only prepare a report and show it to you in full. Nothing is sent unless you then email it to us (the "Open email" button creates a draft that you send yourself) or copy it and send it to us. A report contains:</p>
+<p><strong>Reports you choose to send.</strong> "Report a trap" and "This broke the site" let you tell us about a problem. Nothing is sent unless you send it. How it is sent depends on your version of SafeClick:</p>
+<ul>
+<li><strong>Version 0.1.1 and later:</strong> you press "Send anonymously". "See what's sent" shows the whole report first.</li>
+<li><strong>Version 0.1.0:</strong> SafeClick shows you the report, and you email it to us yourself (or copy it and send it). We then receive your email address.</li>
+</ul>
+<p>A report contains:</p>
 <ul>
 <li>the address of the page you were on, without anything after "?" or "#"</li>
 <li>what kind of problem it is (a missed trap, or a site that broke)</li>
+<li>anything you write about the problem</li>
 <li>a short description of up to 10 page elements SafeClick flagged or removed: the type of element, its class name, size and position, why it was flagged, and the domain it links to</li>
 <li>the domain names of any new tabs or redirects the page tried, and whether SafeClick blocked them</li>
-<li>anything you add to the email yourself</li>
+<li>in version 0.1.1 and later, for "Report a trap" only: a short description of up to 10 elements SafeClick looked at but did not flag, and the domain names of frames embedded in the page</li>
+<li>in version 0.1.1 and later: the SafeClick version, rules version, browser name and version, and whether Auto Clean was on</li>
 </ul>
 <p>It contains no page text, screenshots, form contents or cookies.</p>
-<p>A report does not include your name, your settings, your other tabs, or your browsing history. Page addresses can sometimes contain personal details (for example a search term or an account ID), so please do not report pages that show private information.</p>
-<p>Reports and messages reach us as ordinary email in our Gmail inbox, so we receive your email address along with what you send. We use your address only to reply to you.</p>
+<p>A report sent with "Send anonymously" does not include your name, email address, an account or device identifier, your settings other than Auto Clean, your other tabs, or your browsing history. Page addresses and the text you write can contain personal details, so please do not report pages that show private information, and do not type personal details in the box.</p>
+<p>Anonymous reports are received and stored by Cloudflare, our hosting provider. Like any web server, it sees the IP address a report arrives from. We use it for a moment to limit spam and we do not store it with the report or anywhere else.</p>
+<p>If you email us, we receive your email address with your message and use it only to reply to you.</p>
 <p>We use reports only to fix SafeClick and improve its rules.</p>
 <h2>What we never do</h2>
 <ul>
@@ -51,12 +59,12 @@
 <li>We do not use your data for advertising, and SafeClick shows no ads.</li>
 <li>We do not collect or keep your browsing history.</li>
 <li>We do not use your data to decide credit-worthiness or for lending.</li>
-<li>We do not share your data with anyone, except a hosting or email provider that helps us run SafeClick, or when the law requires it.</li>
+<li>We do not share your data with anyone, except providers that help us run SafeClick (hosting, email, and software tools such as an AI assistant we use to read and fix reports), or when the law requires it.</li>
 </ul>
 <p>When you send a report, a person on our small team may read it in order to fix the problem. That is the only time a person sees data from SafeClick, and only because you chose to send it.</p>
 <p><strong>Chrome Web Store Limited Use.</strong> The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements. SafeClick collects and uses data only for its single purpose: protecting you from scam pop-ups, fake buttons and other page traps.</p>
 <h2>How long we keep reports</h2>
-<p>We keep a report until the problem is fixed, and for no more than 12 months. To have a report or email deleted sooner, write to safeclick.help@gmail.com with the page address you reported and roughly when you sent it.</p>
+<p>Anonymous reports are deleted automatically after 12 months, and we delete emails within 12 months. Because anonymous reports carry no name, to have one deleted sooner, write to safeclick.help@gmail.com with the page address you reported and roughly when you sent it.</p>
 <h2>Children</h2>
 <p>SafeClick is not directed at children under 13 and does not knowingly collect personal information from them.</p>
 <h2>Changes to this policy</h2>
